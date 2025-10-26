@@ -1,5 +1,5 @@
 # modulos/professor.py
-from .pessoa import Pessoa  # Import relativo
+from .pessoa import Pessoa
 
 class Professor(Pessoa):
     def __init__(self, nome, login, senha, titulacao):
@@ -8,3 +8,6 @@ class Professor(Pessoa):
 
     def consulta_titulacao(self):
         return self.__titulacao
+
+    def tipo_pessoa(self):
+        return "Professor"

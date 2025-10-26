@@ -1,5 +1,7 @@
 # modulos/pessoa.py
-class Pessoa:
+from abc import ABC, abstractmethod
+
+class Pessoa(ABC):
     def __init__(self, nome, login, senha):
         self.__nome = nome
         self.__login = login
@@ -7,3 +9,8 @@ class Pessoa:
 
     def consulta_nome(self):
         return self.__nome
+
+    @abstractmethod
+    def tipo_pessoa(self):
+        """Método abstrato que deve ser implementado pelas subclasses."""
+        pass
